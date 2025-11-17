@@ -1,0 +1,85 @@
+/**
+ * PlayerCard.css
+ * 
+ * This file contains all the styling for the PlayerCard component.
+ * CSS classes are used to style the JSX elements in PlayerCard.jsx
+ */
+
+/* Main card container - styles the entire player card */
+.player-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Beautiful gradient background */
+  border-radius: 15px; /* Rounded corners */
+  padding: 20px; /* Space inside the card */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation on hover */
+  color: white; /* White text color */
+  max-width: 300px; /* Maximum width of the card */
+  margin: 15px; /* Space around the card */
+}
+
+/* Hover effect - when user moves mouse over the card */
+.player-card:hover {
+  transform: translateY(-5px); /* Moves card up slightly */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); /* Stronger shadow on hover */
+}
+
+/* Container for the player's image */
+.player-image-container {
+  width: 100%; /* Full width of the card */
+  height: 250px; /* Fixed height for images */
+  border-radius: 10px; /* Rounded corners for image */
+  overflow: hidden; /* Hides image overflow */
+  margin-bottom: 15px; /* Space below the image */
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent white background */
+  display: flex; /* Flexbox for centering */
+  align-items: center; /* Center vertically */
+  justify-content: center; /* Center horizontally */
+}
+
+/* The actual player image */
+.player-image {
+  width: 100%; /* Full width of container */
+  height: 100%; /* Full height of container */
+  object-fit: cover; /* Covers the entire area, maintains aspect ratio */
+}
+
+/* Container for player information (name, nationality, age) */
+.player-info {
+  text-align: center; /* Center all text */
+}
+
+/* Player's name styling */
+.player-name {
+  font-size: 1.5rem; /* Large font size */
+  margin: 0 0 15px 0; /* Margin bottom only */
+  font-weight: bold; /* Bold text */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Text shadow for readability */
+}
+
+/* Container for nationality and age details */
+.player-details {
+  display: flex; /* Flexbox layout */
+  flex-direction: column; /* Stack items vertically */
+  gap: 8px; /* Space between items */
+}
+
+/* Paragraph styling inside player-details */
+.player-details p {
+  margin: 0; /* No margin */
+  font-size: 1rem; /* Standard font size */
+}
+
+/* Label styling (e.g., "Nationality:", "Age:") */
+.label {
+  font-weight: bold; /* Bold text */
+  margin-right: 5px; /* Space after the label */
+}
+
+/* Responsive design - for mobile devices */
+@media (max-width: 768px) {
+  .player-card {
+    max-width: 100%; /* Full width on mobile */
+    margin: 10px 0; /* Vertical margin only */
+  }
+}
+

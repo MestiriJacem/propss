@@ -1,0 +1,56 @@
+/**
+ * App.css
+ * 
+ * This file contains styling for the main App component.
+ * These styles control the layout of the entire page.
+ */
+
+/* Main container for the entire app content */
+.app-container {
+  padding: 20px; /* Space inside the container */
+  max-width: 1400px; /* Maximum width to prevent content from being too wide */
+  margin: 0 auto; /* Centers the container horizontally */
+}
+
+/* Main page title styling */
+.main-title {
+  text-align: center; /* Center the text */
+  color: #333; /* Dark gray color */
+  font-size: 2.5rem; /* Large font size */
+  margin: 20px 0 10px 0; /* Vertical margins */
+}
+
+/* Subtitle styling (explanation text) */
+.subtitle {
+  text-align: center; /* Center the text */
+  color: #666; /* Medium gray color */
+  font-size: 1.1rem; /* Slightly larger than normal text */
+  margin-bottom: 30px; /* Space below the subtitle */
+}
+
+/* Container that holds all the player cards */
+.players-container {
+  display: flex; /* Flexbox layout */
+  flex-wrap: wrap; /* Allows cards to wrap to next line if needed */
+  justify-content: center; /* Centers the cards horizontally */
+  gap: 10px; /* Space between cards */
+}
+
+/* Responsive design - adjusts layout for mobile devices */
+@media (max-width: 768px) {
+  /* Smaller title on mobile */
+  .main-title {
+    font-size: 2rem; /* Smaller font size */
+  }
+  
+  /* Smaller subtitle on mobile */
+  .subtitle {
+    font-size: 1rem; /* Standard font size */
+  }
+  
+  /* Stack cards vertically on mobile */
+  .players-container {
+    flex-direction: column; /* Stack vertically */
+    align-items: center; /* Center cards */
+  }
+}
